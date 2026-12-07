@@ -5,7 +5,7 @@
  },
  "catfish": {
   "fail": 0,
-  "hash": "8062c29bcee1"
+  "hash": "5b4ab948669d"
  },
  "jazzspot-intro": {
   "fail": 0,
@@ -17,23 +17,23 @@
  },
  "yoyogi-naru": {
   "fail": 0,
-  "hash": "da39a3ee5e6b"
+  "hash": "6792ecafa98d"
  },
  "dolphy": {
   "fail": 0,
   "hash": "250d05e77c43"
  },
  "jazz-swan": {
-  "fail": 9,
+  "fail": 10,
   "hash": "4b7c35556e86"
  },
  "rpm-shimokita": {
   "fail": 0,
-  "hash": "b6fe5e87f41f"
+  "hash": "17171a153b71"
  },
  "j-flow": {
   "fail": 0,
-  "hash": "13b6290c5dd9"
+  "hash": "d64674265c5c"
  },
  "sugar-hill": {
   "fail": 0,
@@ -48,12 +48,12 @@
   "hash": "47072ec1cf36"
  },
  "nardis-kashiwa": {
-  "fail": 11,
+  "fail": 12,
   "hash": ""
  },
  "hot-house": {
   "fail": 0,
-  "hash": "6e99e6e1aef5"
+  "hash": "de7e4ba8409c"
  },
  "clipper": {
   "fail": 0,
@@ -61,7 +61,7 @@
  },
  "jam-chiba": {
   "fail": 0,
-  "hash": "d8d074799db5"
+  "hash": "f1a8e8eaeedb"
  },
  "studio-wuu": {
   "fail": 0,
@@ -69,11 +69,11 @@
  },
  "akasaka-kei": {
   "fail": 0,
-  "hash": "b6a81fdadde9"
+  "hash": "35d39833f150"
  },
  "artjazz-ms": {
   "fail": 0,
-  "hash": "eb4bb0fc5a91"
+  "hash": "40a4a52d89b8"
  },
  "sunnyside-takesato": {
   "fail": 0,
