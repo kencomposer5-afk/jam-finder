@@ -17,23 +17,23 @@
  },
  "yoyogi-naru": {
   "fail": 0,
-  "hash": "6792ecafa98d"
+  "hash": "da39a3ee5e6b"
  },
  "dolphy": {
   "fail": 0,
   "hash": "250d05e77c43"
  },
  "jazz-swan": {
-  "fail": 10,
+  "fail": 0,
   "hash": "4b7c35556e86"
  },
  "rpm-shimokita": {
   "fail": 0,
-  "hash": "17171a153b71"
+  "hash": "30fab31b1e27"
  },
  "j-flow": {
   "fail": 0,
-  "hash": "d64674265c5c"
+  "hash": "c5e6cba918cf"
  },
  "sugar-hill": {
   "fail": 0,
@@ -48,7 +48,7 @@
   "hash": "47072ec1cf36"
  },
  "nardis-kashiwa": {
-  "fail": 12,
+  "fail": 13,
   "hash": ""
  },
  "hot-house": {
