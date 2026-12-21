@@ -5,7 +5,7 @@
  },
  "catfish": {
   "fail": 0,
-  "hash": "5b4ab948669d"
+  "hash": "e8d18c399d6f"
  },
  "jazzspot-intro": {
   "fail": 0,
@@ -24,16 +24,16 @@
   "hash": "250d05e77c43"
  },
  "jazz-swan": {
-  "fail": 0,
+  "fail": 1,
   "hash": "4b7c35556e86"
  },
  "rpm-shimokita": {
   "fail": 0,
-  "hash": "30fab31b1e27"
+  "hash": "8ac2aa240d15"
  },
  "j-flow": {
   "fail": 0,
-  "hash": "c5e6cba918cf"
+  "hash": "60cf925ec477"
  },
  "sugar-hill": {
   "fail": 0,
@@ -48,7 +48,7 @@
   "hash": "47072ec1cf36"
  },
  "nardis-kashiwa": {
-  "fail": 13,
+  "fail": 14,
   "hash": ""
  },
  "hot-house": {

@@ -1,20 +1,20 @@
-# 週次チェック(2026-12-14 18:22 JST)
+# 週次チェック(2026-12-21 09:13 JST)
 
-- 点検した会場: 19件 / 読めなかった: 1件 / 公式URLなし・SNSのため対象外: 15件
+- 点検した会場: 18件 / 読めなかった: 2件 / 公式URLなし・SNSのため対象外: 15件
 - 自動では何も書き換えていません。内容を確認して `data/venues.json` に反映してください。
 
 ## 要確認
+### Catfish(蒲田)
+https://www.catfishtokyo.com/
+- ジャム/セッションに関する記載が前回から変わっています(日程・料金の変更かも)
+
 ### JazzSpot Intro
 https://jazzspot.intro.co.jp/
 - ページ上に未登録の開催パターン(推測): 毎週金曜
 
-### 代々木NARU
-http://www.yoyogi-naru.com/
-- ジャム/セッションに関する記載が前回から変わっています(日程・料金の変更かも)
-
 ### Jazz & Coffee Swan
 http://swan.o.oo7.jp/
-- 「移転」の記載: 1985年に新所沢に移転した時からある、外の小さな看板
+- 公式サイトを読めません(robots.txt で取得不可)
 
 ### Music Bar RPM
 http://www.rpmshimokita.com/
@@ -26,7 +26,7 @@ https://j-flow.net/
 
 ### 柏 Nardis
 https://knardis.com
-- 公式サイトを読めません(<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f) — 13回連続。**閉店・移転の可能性**があるので確認を
+- 公式サイトを読めません(<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f) — 14回連続。**閉店・移転の可能性**があるので確認を
 
 ### JAM(邪夢)
 https://musicians-paradise-jam.com/
