@@ -1,4 +1,4 @@
-# 週次チェック(2026-12-21 09:13 JST)
+# 週次チェック(2026-12-28 09:39 JST)
 
 - 点検した会場: 18件 / 読めなかった: 2件 / 公式URLなし・SNSのため対象外: 15件
 - 自動では何も書き換えていません。内容を確認して `data/venues.json` に反映してください。
@@ -14,7 +14,7 @@ https://jazzspot.intro.co.jp/
 
 ### Jazz & Coffee Swan
 http://swan.o.oo7.jp/
-- 公式サイトを読めません(robots.txt で取得不可)
+- 「移転」の記載: 1985年に新所沢に移転した時からある、外の小さな看板
 
 ### Music Bar RPM
 http://www.rpmshimokita.com/
@@ -24,13 +24,17 @@ http://www.rpmshimokita.com/
 https://j-flow.net/
 - ジャム/セッションに関する記載が前回から変わっています(日程・料金の変更かも)
 
+### jazz&drinks Sugar Hill
+https://www.sugarhill.jp/schedule/
+- ジャム/セッションに関する記載が前回から変わっています(日程・料金の変更かも)
+
 ### 柏 Nardis
 https://knardis.com
-- 公式サイトを読めません(<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f) — 14回連続。**閉店・移転の可能性**があるので確認を
+- 公式サイトを読めません(<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f) — 15回連続。**閉店・移転の可能性**があるので確認を
 
 ### JAM(邪夢)
 https://musicians-paradise-jam.com/
-- 「閉店」の記載: 2026年1月末の閉店発表後、
+- 公式サイトを読めません(robots.txt で取得不可)
 
 ### Jazz Bar 武里SUNNY SIDE
 http://sunnyside-jazzclub.com/
