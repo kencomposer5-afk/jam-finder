@@ -1,160 +1,6 @@
 {
- "updated": "2026-12-31T09:44+09:00",
+ "updated": "2027-01-01T10:00+09:00",
  "sessions": [
-  {
-   "id": "j-flow-2026-12-31-18:00",
-   "date": "2026-12-31",
-   "start": "18:00",
-   "time_note": "",
-   "end": "22:00",
-   "venue": "JazzセッションCafe J-flow",
-   "pref": "東京",
-   "area": "錦糸町・墨田区",
-   "genre": [
-    "jazz"
-   ],
-   "address": "東京都墨田区亀沢3-13-6 岩崎ビル2F",
-   "url": "https://j-flow.net/",
-   "fee": "2,800〜3,200円+オーダー(日により変動)",
-   "level": "ほぼ毎日(毎週火曜休み)。ホストが日替わり。リスナーも歓迎",
-   "instruments": "ホスト+リズムセクション",
-   "note": "",
-   "warn": false,
-   "sample": false,
-   "src": "アットジャズ(10月の表と店舗情報が一致・公式未確認)"
-  },
-  {
-   "id": "jazzspot-intro-2026-12-31-18:30",
-   "date": "2026-12-31",
-   "start": "18:30",
-   "time_note": "",
-   "end": "24:00",
-   "venue": "JazzSpot Intro",
-   "pref": "東京",
-   "area": "高田馬場",
-   "genre": [
-    "jazz"
-   ],
-   "address": "東京都新宿区(高田馬場駅 徒歩5分)",
-   "url": "https://jazzspot.intro.co.jp/",
-   "fee": "入場料2,000円(1ドリンク付)",
-   "level": "練習ジャム(火〜日)。金曜はバータイムでセッションは別会場。土曜は10時間のオールナイト",
-   "instruments": "ジャムセッション(土曜はオールナイト)",
-   "note": "",
-   "warn": false,
-   "sample": false,
-   "src": ""
-  },
-  {
-   "id": "kikuna-jam-2026-12-31-19:00",
-   "date": "2026-12-31",
-   "start": "19:00",
-   "time_note": "",
-   "end": "23:00",
-   "venue": "Kikuna Jam",
-   "pref": "神奈川",
-   "area": "横浜・菊名",
-   "genre": [
-    "jazz"
-   ],
-   "address": "横浜市港北区菊名7-5-10 菊名アメニティ1F",
-   "url": "https://kikunalivejam.wixsite.com/kikunalivejam",
-   "fee": "1,200円(1ドリンク付)",
-   "level": "セッション専門。毎日ホストメンバーが在籍",
-   "instruments": "曜日によりホストの楽器が異なる(詳細は公式)",
-   "note": "",
-   "warn": true,
-   "sample": false,
-   "src": ""
-  },
-  {
-   "id": "rpm-shimokita-2026-12-31-19:00",
-   "date": "2026-12-31",
-   "start": "19:00",
-   "time_note": "",
-   "end": "22:30",
-   "venue": "Music Bar RPM",
-   "pref": "東京",
-   "area": "下北沢",
-   "genre": [
-    "all"
-   ],
-   "address": "東京都世田谷区北沢2-7-5 下北沢プラッツB1",
-   "url": "http://www.rpmshimokita.com/",
-   "fee": "演奏者3,500円 / 聴くだけ4,000円(どちらも2ドリンク込・現金のみ)",
-   "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
-   "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
-   "note": "",
-   "warn": false,
-   "sample": false,
-   "src": ""
-  },
-  {
-   "id": "hot-house-2026-12-31-19:00",
-   "date": "2026-12-31",
-   "start": "19:00",
-   "time_note": "",
-   "end": "",
-   "venue": "HOT HOUSE",
-   "pref": "千葉",
-   "area": "市川(行徳)",
-   "genre": [
-    "jazz"
-   ],
-   "address": "千葉県市川市福栄1-3-21",
-   "url": "https://www.jbs-co.com/hothouse/",
-   "fee": "ミュージックチャージ1,000円",
-   "level": "毎週木曜19:00〜。ホストはピアノ・ベース(日・月・祝は定休)",
-   "instruments": "",
-   "note": "",
-   "warn": true,
-   "sample": false,
-   "src": "アットジャズ(公式サイトの稼働は確認・日程の記載は確認できず)"
-  },
-  {
-   "id": "bright-brown-2026-12-31-19:30",
-   "date": "2026-12-31",
-   "start": "19:30",
-   "time_note": "",
-   "end": "22:30",
-   "venue": "Bright Brown",
-   "pref": "東京",
-   "area": "中野",
-   "genre": [
-    "blues"
-   ],
-   "address": "東京都中野区 Bright Brown",
-   "url": "https://brightbrownnakano.wixsite.com/brightbrown/session",
-   "fee": "チャージ1,000円 + 1オーダー1,000円",
-   "level": "プロ〜アマ・学生まで誰でも",
-   "instruments": "ブルースセッション。どなたでも参加可",
-   "note": "",
-   "warn": false,
-   "sample": false,
-   "src": ""
-  },
-  {
-   "id": "corcovado-tama-2026-12-31-19:30",
-   "date": "2026-12-31",
-   "start": "19:30",
-   "time_note": "",
-   "end": "",
-   "venue": "音楽工房コルコバード",
-   "pref": "東京",
-   "area": "多摩センター",
-   "genre": [
-    "jazz"
-   ],
-   "address": "",
-   "url": "",
-   "fee": "1,500円+1ドリンク",
-   "level": "月曜はジャズセッション",
-   "instruments": "",
-   "note": "",
-   "warn": false,
-   "sample": false,
-   "src": "今日ジャズ(月曜)・セッションマップ(木曜)・公式未確認"
-  },
   {
    "id": "j-flow-2027-01-01-18:00",
    "date": "2027-01-01",
@@ -217,7 +63,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -415,7 +261,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -591,7 +437,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -657,7 +503,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -855,7 +701,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -943,7 +789,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1031,7 +877,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1163,7 +1009,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1383,7 +1229,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1537,7 +1383,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1625,7 +1471,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1823,7 +1669,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1911,7 +1757,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -1999,7 +1845,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2153,7 +1999,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2351,7 +2197,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2527,7 +2373,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2593,7 +2439,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2791,7 +2637,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2879,7 +2725,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -2989,7 +2835,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -3121,7 +2967,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -3363,7 +3209,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -3561,7 +3407,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -3627,7 +3473,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -3825,7 +3671,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -3913,7 +3759,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4023,7 +3869,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4155,7 +4001,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4353,7 +4199,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4463,7 +4309,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4529,7 +4375,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4727,7 +4573,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4815,7 +4661,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -4903,7 +4749,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5035,7 +4881,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5233,7 +5079,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5409,7 +5255,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5497,7 +5343,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5695,7 +5541,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5783,7 +5629,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -5871,7 +5717,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6025,7 +5871,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6245,7 +6091,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6399,7 +6245,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6465,7 +6311,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6663,7 +6509,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6751,7 +6597,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6861,7 +6707,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -6993,7 +6839,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7191,7 +7037,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7367,7 +7213,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7433,7 +7279,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7631,7 +7477,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7719,7 +7565,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7829,7 +7675,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -7961,7 +7807,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8203,7 +8049,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8401,7 +8247,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8467,7 +8313,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8665,7 +8511,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8753,7 +8599,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8841,7 +8687,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -8973,7 +8819,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9171,7 +9017,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9347,7 +9193,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9435,7 +9281,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9633,7 +9479,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9721,7 +9567,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9809,7 +9655,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -9963,7 +9809,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10183,7 +10029,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10337,7 +10183,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10403,7 +10249,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10601,7 +10447,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10689,7 +10535,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10799,7 +10645,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -10931,7 +10777,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11129,7 +10975,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11305,7 +11151,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11371,7 +11217,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11569,7 +11415,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11657,7 +11503,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11767,7 +11613,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -11899,7 +11745,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -12141,7 +11987,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -12339,7 +12185,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -12405,7 +12251,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -12603,7 +12449,7 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
-   "warn": false,
+   "warn": true,
    "sample": false,
    "src": ""
   },
@@ -12691,9 +12537,163 @@
    "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
    "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
    "note": "",
+   "warn": true,
+   "sample": false,
+   "src": ""
+  },
+  {
+   "id": "j-flow-2027-04-01-18:00",
+   "date": "2027-04-01",
+   "start": "18:00",
+   "time_note": "",
+   "end": "22:00",
+   "venue": "JazzセッションCafe J-flow",
+   "pref": "東京",
+   "area": "錦糸町・墨田区",
+   "genre": [
+    "jazz"
+   ],
+   "address": "東京都墨田区亀沢3-13-6 岩崎ビル2F",
+   "url": "https://j-flow.net/",
+   "fee": "2,800〜3,200円+オーダー(日により変動)",
+   "level": "ほぼ毎日(毎週火曜休み)。ホストが日替わり。リスナーも歓迎",
+   "instruments": "ホスト+リズムセクション",
+   "note": "",
+   "warn": false,
+   "sample": false,
+   "src": "アットジャズ(10月の表と店舗情報が一致・公式未確認)"
+  },
+  {
+   "id": "jazzspot-intro-2027-04-01-18:30",
+   "date": "2027-04-01",
+   "start": "18:30",
+   "time_note": "",
+   "end": "24:00",
+   "venue": "JazzSpot Intro",
+   "pref": "東京",
+   "area": "高田馬場",
+   "genre": [
+    "jazz"
+   ],
+   "address": "東京都新宿区(高田馬場駅 徒歩5分)",
+   "url": "https://jazzspot.intro.co.jp/",
+   "fee": "入場料2,000円(1ドリンク付)",
+   "level": "練習ジャム(火〜日)。金曜はバータイムでセッションは別会場。土曜は10時間のオールナイト",
+   "instruments": "ジャムセッション(土曜はオールナイト)",
+   "note": "",
    "warn": false,
    "sample": false,
    "src": ""
+  },
+  {
+   "id": "kikuna-jam-2027-04-01-19:00",
+   "date": "2027-04-01",
+   "start": "19:00",
+   "time_note": "",
+   "end": "23:00",
+   "venue": "Kikuna Jam",
+   "pref": "神奈川",
+   "area": "横浜・菊名",
+   "genre": [
+    "jazz"
+   ],
+   "address": "横浜市港北区菊名7-5-10 菊名アメニティ1F",
+   "url": "https://kikunalivejam.wixsite.com/kikunalivejam",
+   "fee": "1,200円(1ドリンク付)",
+   "level": "セッション専門。毎日ホストメンバーが在籍",
+   "instruments": "曜日によりホストの楽器が異なる(詳細は公式)",
+   "note": "",
+   "warn": true,
+   "sample": false,
+   "src": ""
+  },
+  {
+   "id": "rpm-shimokita-2027-04-01-19:00",
+   "date": "2027-04-01",
+   "start": "19:00",
+   "time_note": "",
+   "end": "22:30",
+   "venue": "Music Bar RPM",
+   "pref": "東京",
+   "area": "下北沢",
+   "genre": [
+    "all"
+   ],
+   "address": "東京都世田谷区北沢2-7-5 下北沢プラッツB1",
+   "url": "http://www.rpmshimokita.com/",
+   "fee": "演奏者3,500円 / 聴くだけ4,000円(どちらも2ドリンク込・現金のみ)",
+   "level": "毎日ホストが替わるセッションバー(ジャンル問わず)",
+   "instruments": "ホストは日替わり(公式スケジュール参照)。日によりライブのみ・長時間の日あり。席の予約は不可",
+   "note": "",
+   "warn": true,
+   "sample": false,
+   "src": ""
+  },
+  {
+   "id": "hot-house-2027-04-01-19:00",
+   "date": "2027-04-01",
+   "start": "19:00",
+   "time_note": "",
+   "end": "",
+   "venue": "HOT HOUSE",
+   "pref": "千葉",
+   "area": "市川(行徳)",
+   "genre": [
+    "jazz"
+   ],
+   "address": "千葉県市川市福栄1-3-21",
+   "url": "https://www.jbs-co.com/hothouse/",
+   "fee": "ミュージックチャージ1,000円",
+   "level": "毎週木曜19:00〜。ホストはピアノ・ベース(日・月・祝は定休)",
+   "instruments": "",
+   "note": "",
+   "warn": true,
+   "sample": false,
+   "src": "アットジャズ(公式サイトの稼働は確認・日程の記載は確認できず)"
+  },
+  {
+   "id": "bright-brown-2027-04-01-19:30",
+   "date": "2027-04-01",
+   "start": "19:30",
+   "time_note": "",
+   "end": "22:30",
+   "venue": "Bright Brown",
+   "pref": "東京",
+   "area": "中野",
+   "genre": [
+    "blues"
+   ],
+   "address": "東京都中野区 Bright Brown",
+   "url": "https://brightbrownnakano.wixsite.com/brightbrown/session",
+   "fee": "チャージ1,000円 + 1オーダー1,000円",
+   "level": "プロ〜アマ・学生まで誰でも",
+   "instruments": "ブルースセッション。どなたでも参加可",
+   "note": "",
+   "warn": false,
+   "sample": false,
+   "src": ""
+  },
+  {
+   "id": "corcovado-tama-2027-04-01-19:30",
+   "date": "2027-04-01",
+   "start": "19:30",
+   "time_note": "",
+   "end": "",
+   "venue": "音楽工房コルコバード",
+   "pref": "東京",
+   "area": "多摩センター",
+   "genre": [
+    "jazz"
+   ],
+   "address": "",
+   "url": "",
+   "fee": "1,500円+1ドリンク",
+   "level": "月曜はジャズセッション",
+   "instruments": "",
+   "note": "",
+   "warn": false,
+   "sample": false,
+   "src": "今日ジャズ(月曜)・セッションマップ(木曜)・公式未確認"
   }
  ]
 }
